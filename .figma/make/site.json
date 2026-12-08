@@ -1,0 +1,7 @@
+{
+  "title": "FoodBridge — Rescue Surplus Food in Delhi",
+  "description": "FoodBridge lets restaurants, bakeries, caterers and supermarkets list surplus food in under a minute and routes it to verified NGOs and shelters, or to individuals at a steep discount, before it spoils.",
+  "language": "en",
+  "robots": { "index": true },
+  "icons": { "icon": "/favicon.png" }
+}
